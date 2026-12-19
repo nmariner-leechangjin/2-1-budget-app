@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+env/
+
+# 테스트·도구 캐시
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.tox/
+
+# 실행 중 생성되는 데이터/산출물 (저장소에 커밋하지 않음)
+data/
+backups/
+*.tmp
+*.tmp.*
+budget_export_*.csv
+*.log
+
+# 편집기/OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
